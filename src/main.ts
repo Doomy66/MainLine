@@ -36,6 +36,14 @@ const CHAR_GEN = "https://doomy66.github.io/Traveller-Char-Gen/";
 const TRAVELLER_ONE = "https://doomy66.github.io/Traveller-One/";
 const RELEASE_NOTES = "https://github.com/Doomy66/MainLine/blob/main/CHANGELOG.md";
 
+/** The other Traveller applications on the title screen, each with a line on what it is. */
+const OTHERS: readonly [string, string, string][] = [
+  ["PlanetHex", PLANETHEX, "A planet and sector generator: a world's surface as a hex map and a globe, up to a whole sector."],
+  ["Traveller Ship Designer", SHIP_DESIGNER, "Starships to High Guard 2022, and the design sheet the book would print."],
+  ["Traveller Character Generator", CHAR_GEN, "Characters to the 2022 Core Rulebook, term by term with every die shown, and NPCs by the crowd."],
+  ["TravellerOne", TRAVELLER_ONE, "A merchant captain's life from the bridge of your own ship, in 3D: trade, patrons, the law and fights between the stars."],
+];
+
 /** The pictures on the title screen's cards, drawn to a 48 grid. */
 const ICONS = {
   resume:
@@ -155,7 +163,17 @@ async function title(message = ""): Promise<void> {
             link("Suggestions", suggestionUrl()),
             h("span", { class: "faint" }, `v${__APP_VERSION__}`),
           ),
-          h("div", {}, h("span", { class: "faint" }, "Also for Traveller:"), link("PlanetHex", PLANETHEX), link("Traveller Ship Designer", SHIP_DESIGNER), link("Traveller Character Generator", CHAR_GEN), link("TravellerOne", TRAVELLER_ONE)),
+          // The other Traveller applications, each with a line on what it is.
+          h(
+            "section",
+            { class: "title-others" },
+            h("span", { class: "faint" }, "Also for Traveller"),
+            h(
+              "ul",
+              {},
+              ...OTHERS.map(([name, href, what]) => h("li", {}, link(name, href), h("span", {}, what))),
+            ),
+          ),
           h(
             "p",
             {},
