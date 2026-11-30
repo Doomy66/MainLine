@@ -14,7 +14,7 @@
 
 - The ship design engine follows the designer: ships can carry marines, who need berths but are not crew. The
   Musuna Frigate, Azhanti High Lightning Frigate and Broadsword Mercenary Cruiser carry theirs, and the Gremlin
-  Strike Boat is now a military ship with heavier armour.
+  Strike Boat is now a military ship with heavier armour and 24 marines.
 
 - The ship design engine is brought up to the designer's latest. No catalogue ship changes; the designer's new
   automation rule and vehicle list come with it, unused by the game for now.
