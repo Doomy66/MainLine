@@ -9,8 +9,8 @@
 - A new class in the catalogue: the Gremlin Strike Boat, an 800-ton jump-3 raider built to run down merchants,
   disable them with an ion cannon and board them.
 
-- Another new class: the Swan, the 800-ton jump-3 merchant the Gremlin was converted from, with over 250 tons
-  of hold and staterooms to spare for passengers.
+- Another new class: the Swan, the 800-ton jump-3 merchant the Gremlin was converted from, with over 230 tons
+  of hold, staterooms to spare for passengers and four turrets.
 
 - The ship design engine follows the designer: ships can carry marines, who need berths but are not crew. The
   Musuna Frigate, Azhanti High Lightning Frigate and Broadsword Mercenary Cruiser carry theirs, and the Gremlin
