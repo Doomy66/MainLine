@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.6.0
 
 - A world's details name its bases as the published sector has them: a corsair base, a naval depot, a military
   base or a way station, where they all read Naval or Scout before. They still count as the naval or scout base
@@ -14,7 +14,8 @@
 
 - The ship design engine follows the designer: ships can carry marines, who need berths but are not crew. The
   Musuna Frigate, Azhanti High Lightning Frigate and Broadsword Mercenary Cruiser carry theirs, and the Gremlin
-  Strike Boat is now a military ship with Thrust 6, heavier armour, 24 marines and a two-deck floor plan.
+  Strike Boat is now a military ship with Thrust 6, heavier armour, a fusion barbette, 12 marines and a two-deck
+  floor plan.
 
 - The ship design engine is brought up to the designer's latest. No catalogue ship changes; the designer's new
   automation rule and vehicle list come with it, unused by the game for now.
