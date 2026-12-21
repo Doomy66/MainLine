@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- Twenty-one ship classes in the catalogue now carry floor plans, after the deck plans in the book, with each room
+  sized to the class's own tonnage: the Scout/Courier, Free Trader, Far Trader, Ship's Boat, Pinnace, Modular
+  Cutter, Express Boat, Seeker, Safari Ship, Yacht, Dragon, Gazelle, Laboratory Ship, Patrol Corvette,
+  Subsidised Merchant and Liner, Donosev, Corsair, Mercenary Cruiser, Destroyer Escort and Leviathan.
+
 ## 0.6.0
 
 - A world's details name its bases as the published sector has them: a corsair base, a naval depot, a military
