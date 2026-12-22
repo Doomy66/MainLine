@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.1
+
+- The Farstrider Scout, Gremlin Strike Boat and Swan carry their latest floor plans. Nothing about them in play
+  changes.
+
 ## 0.7.0
 
 - A new class in the catalogue: the Farstrider Scout, a 400-ton TL15 exploration vessel with jump 4, a parsec of
