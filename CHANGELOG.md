@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.7.0
 
 - A new class in the catalogue: the Farstrider Scout, a 400-ton TL15 exploration vessel with jump 4, a parsec of
   fuel in hand, survey sensors, probe drones and laboratories.
