@@ -30,7 +30,7 @@ of writing, this is 100% Claude generated to my exacting requirements.
   run through a copy of its High Guard engine in
   [src/shipdesign/](src/shipdesign/). Tonnage, hull points, armour, drives,
   fuel, weapons, crew and price all come off the design sheet, and nothing is
-  typed in twice. The catalogue in [ships/](ships/) has 33 classes, from a
+  typed in twice. The catalogue in [ships/](ships/) has 43 classes, from a
   10-ton fighter to the 60,000-ton Azhanti High Lightning. They are rebuilt from
   published designs, and each one's source is in
   [ships/SOURCES.md](ships/SOURCES.md). You can import more at any shipyard

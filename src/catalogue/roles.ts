@@ -32,6 +32,7 @@ const CIVILIAN: ReadonlySet<string> = new Set([
   "Laboratory-Ship",
   "Scout-Courier",
   "Donosev-Survey-Scout",
+  "Farstrider-Scout",
   "Express-Boat",
   "Hydrogen-Fleet-Tanker",
   "Ships-Boat",

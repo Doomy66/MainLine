@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- A new class in the catalogue: the Farstrider Scout, a 400-ton TL15 exploration vessel with jump 4, a parsec of
+  fuel in hand, survey sensors, probe drones and laboratories.
+
+- The Roam Pod now has Thrust 8, and it, the Maul and FOO3 carry the latest floor plans.
+
+- The ship design engine follows the designer: a design can set its own crew, with jobs merged, added or left out.
+
 - Twenty-one ship classes in the catalogue now carry floor plans, after the deck plans in the book, with each room
   sized to the class's own tonnage: the Scout/Courier, Free Trader, Far Trader, Ship's Boat, Pinnace, Modular
   Cutter, Express Boat, Seeker, Safari Ship, Yacht, Dragon, Gazelle, Laboratory Ship, Patrol Corvette,
