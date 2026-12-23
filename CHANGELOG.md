@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.2
+
+- The Corsair and the Donosev Survey Scout carry their latest floor plans. Nothing about them in play changes.
+
 ## 0.7.1
 
 - The Farstrider Scout, Gremlin Strike Boat and Swan carry their latest floor plans. Nothing about them in play
